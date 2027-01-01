@@ -1,9 +1,9 @@
 {
   "date": "2027-01-01",
   "file": "ALIEF_MAILPRO.exe",
-  "notes": "Blokir pengirim otomatis, akun pribadi berkata sandi, buku alamat otomatis, ikon jenis email (klas, gambar, invoice, penawaran), label proyek, pengingat tindak lanjut, simpan lampiran ke folder proyek, notifikasi pembaruan.",
-  "sha256": "791f5d90bf2abbaabf9577a65fc8b66e787482f2e456438a2d874f93f332d3c0",
-  "sig": "UdxcPKmoD052g9CNd2esrD5cfRKExrqy8quTPvh3abqPeLtNxjLHJfzUtjun95jRukWx8FI7OcqcIBhv244aCg==",
-  "size": 10401280,
-  "version": "1.1.0"
+  "notes": "Kapasitas kotak surat tampil di panel kiri; tombol Hapus arsip di folder Arsip; panel tidak lagi hilang saat klik di luarnya dan isian yang belum disimpan selalu dikonfirmasi.",
+  "sha256": "869d1c9a4b84821e679b738fc2df46f674d59f103115a48d50596f2d1ad08c6c",
+  "sig": "TVvFDpPISrnEWHmSuS4qIzQ/bpIOcGZOV3vmiFzFTIeVVN9mpLVmfgTRgP9oHkQIm0/nbieUKfrOoT4ViIJIAA==",
+  "size": 10418688,
+  "version": "1.2.0"
 }
