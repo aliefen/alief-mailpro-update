@@ -1,9 +1,9 @@
 {
   "date": "2027-01-01",
   "file": "ALIEF_MAILPRO.exe",
-  "notes": "Huruf tulisan modern (Aptos) yang bisa dipilih; perancang tanda tangan berlogo per akun; buka lampiran langsung / dengan aplikasi; baris daftar berselang hijau muda; ikon memakai logo Alief asli.",
-  "sha256": "488120ebd5c2b59717decc1f3bcc0e0d10c7ebf3f18aa72b36229261b4c82606",
-  "sig": "T+1ls2ukb/WSaiGRpo76SVOtcwMrqToys4R3ShRnmeLSPoe8+F0bWTCk9Zro+c4Y/as14fc/ikU0WKXMuCVaBg==",
-  "size": 10295808,
-  "version": "1.0.2"
+  "notes": "Blokir pengirim otomatis, akun pribadi berkata sandi, buku alamat otomatis, ikon jenis email (klas, gambar, invoice, penawaran), label proyek, pengingat tindak lanjut, simpan lampiran ke folder proyek, notifikasi pembaruan.",
+  "sha256": "791f5d90bf2abbaabf9577a65fc8b66e787482f2e456438a2d874f93f332d3c0",
+  "sig": "UdxcPKmoD052g9CNd2esrD5cfRKExrqy8quTPvh3abqPeLtNxjLHJfzUtjun95jRukWx8FI7OcqcIBhv244aCg==",
+  "size": 10401280,
+  "version": "1.1.0"
 }
